@@ -1,16 +1,51 @@
-## Hi there 👋
+# Olá! Eu sou a Vanessa Carvalho 👋
 
-<!--
-**VanessaBCarvalho/VanessaBCarvalho** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+🎓 Estudante de Análise e Desenvolvimento de Sistemas.
 
-Here are some ideas to get you started:
+💻 Desenvolvedora Full Stack em transição de carreira, apaixonada por tecnologia e desenvolvimento de software.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## 🚀 Tecnologias
+
+
+### Front-end
+- Angular
+- TypeScript
+- JavaScript
+- HTML5
+- CSS3
+- Bootstrap
+
+### Banco de Dados
+- PostgreSQL
+- Oracle
+- SQL
+
+### Ferramentas
+- Git
+- GitHub
+- Maven
+- IntelliJ IDEA
+- VS Code
+
+## 📚 Atualmente estudando
+
+Back-end
+- Java
+- Spring Boot
+- REST APIs
+- JPA
+- Hibernate
+- Boas práticas de desenvolvimento
+- Arquitetura de Software
+
+## 🎯 Objetivo
+
+Busco minha primeira oportunidade como Desenvolvedora Full Stack para aplicar meus conhecimentos, aprender continuamente e contribuir com soluções de qualidade.
+
+## 📫 Contato
+
+💼 LinkedIn:
+www.linkedin.com/in/vanessa-carvalho-395b2b1a2
+
+📧 Email:
+vanessa_bcarvalho@hotmail.com
